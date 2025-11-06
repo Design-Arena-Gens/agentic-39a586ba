@@ -1,0 +1,12 @@
+.gii-saas-admin .form-table th {
+  padding-left: 0;
+}
+
+.gii-saas-admin .form-table td input[type="text"],
+.gii-saas-admin .form-table td input[type="password"] {
+  max-width: 420px;
+}
+
+.gii-saas-admin .notice {
+  margin: 1rem 0;
+}

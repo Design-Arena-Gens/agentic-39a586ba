@@ -1,0 +1,24 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: surajx-gii-theme 1.0.0\n"
+"Language: hi_IN\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Products"
+msgstr "उत्पाद"
+
+msgid "Invoices"
+msgstr "इनवॉइस"
+
+msgid "Account"
+msgstr "खाता"
+
+msgid "Continue with Google"
+msgstr "Google से जारी रखें"
+
+msgid "Create GST Invoice"
+msgstr "GST इनवॉइस बनाएँ"
+
+msgid "Generate Invoice"
+msgstr "इनवॉइस जनरेट करें"

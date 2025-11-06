@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: gst-invoice-inventory-saas 1.0.0\n"
+"Language: hi_IN\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Products"
+msgstr "उत्पाद"
+
+msgid "Product saved successfully."
+msgstr "उत्पाद सफलतापूर्वक सहेजा गया।"
+
+msgid "Invoice created successfully."
+msgstr "इनवॉइस सफलतापूर्वक बनाया गया।"
+
+msgid "Authentication required."
+msgstr "प्रमाणीकरण आवश्यक है।"
+
+msgid "Google Client ID"
+msgstr "Google क्लाइंट आईडी"
+
+msgid "Google Client Secret"
+msgstr "Google क्लाइंट सीक्रेट"
+
+msgid "Redirect URI"
+msgstr "रीडायरेक्ट URI"
+
+msgid "GST Invoice SaaS Settings"
+msgstr "GST इनवॉइस SaaS सेटिंग्स"
+
+msgid "Configure Google OAuth credentials used for customer sign-in."
+msgstr "ग्राहक साइन-इन के लिए उपयोग किए जाने वाले Google OAuth क्रेडेंशियल्स कॉन्फ़िगर करें।"
